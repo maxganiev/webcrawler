@@ -1,0 +1,12 @@
+//* Goes for all metrics
+
+//1)*
+//Common:
+//https://bs.serving-sys.ru/Serving/adServer.bs?cn=int&iv=2&
+
+//2)*
+//interactionsStr:
+//interactionsStr=$$
+//OR
+//int:
+//int=

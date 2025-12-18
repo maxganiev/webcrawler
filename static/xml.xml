@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<VAST xmlns:MM="https://api.mediamind.com/V1/DataContracts" version="2.0">
+  <Ad id="1088428751">
+    <InLine>
+      <AdSystem><![CDATA[MediaMind]]></AdSystem>
+      <AdTitle><![CDATA[test_sber_adspector_video_vpaid]]></AdTitle>
+      <Description><![CDATA[test_sber_adspector_video_vpaid]]></Description>
+      <Impression id="1087383155"><![CDATA[https://1042--487a441c-1741-659e-5852-a2913b9de065.stbid.ru]]></Impression>
+      <Impression id="1088008843"><![CDATA[https://487a441c-1741-659e-5852-a2913b9de065.bs.serving-sys.ru]]></Impression>
+      <Impression id="1088073631"><![CDATA[https://dmg.digitaltarget.ru/1/7692/i/i?a=4289&e=487a441c-1741-659e-5852-a2913b9de065]]></Impression>
+      <Creatives>
+        <Creative id="1088428755" AdID="1088428755" sequence="1">
+          <Linear>
+            <Duration>00:00:30</Duration>
+            <TrackingEvents></TrackingEvents>
+            <VideoClicks></VideoClicks>
+            <AdParameters><![CDATA[{"tag":"https://bs.serving-sys.ru/Serving/adServer.bs?cn=display&c=31&ai=1088428755&dg=1088428756&sdg=1088428756&PluID=0&usercookie=487a441c-1741-659e-5852-a2913b9de065&sessionid=d41e179ba486c8c6233&filghtId=&ta=-1&optOut=0&LineID=$$erid$$","zIndex":"1001","vpaidPath":"https://ds.serving-sys.ru/BurstingCachedScripts/VPAID/HTML5_2_4_2","vpaidFileName":"VPAIDAPI.js","adDuration":"00:00:30","phm":0,"instreamFeatureFlags":{"IFF_reducePauseEvent":true,"IFF_UnloadQueue":true,"IFF_Tick":true}}]]></AdParameters>
+            <MediaFiles>
+              <MediaFile id="1088428755" height="720" width="1280" type="application/javascript"
+                delivery="progressive" maintainAspectRatio="true" scalable="true"
+                apiFramework="VPAID"><![CDATA[https://ds.serving-sys.ru/BurstingCachedScriptsDev/VPAID/HTML5_2_4_2/VPAIDAPI.js]]></MediaFile>
+            </MediaFiles>
+          </Linear>
+        </Creative>
+      </Creatives>
+    </InLine>
+  </Ad>
+</VAST>

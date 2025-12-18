@@ -1,0 +1,8 @@
+{
+	"watch": ["test-paths.js", "server.js", "testing/jest-js-browserstack/src/test.config.js"],
+	"ignore": ["test-results/", "**/*.test.js", "node_modules/", "commands/"],
+	"ext": "js,json",
+	"events": {
+		"start": "clear"
+	}
+}

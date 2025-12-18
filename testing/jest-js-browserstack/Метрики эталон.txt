@@ -1,0 +1,33 @@
+https://bs.serving-sys.ru/Serving/adServer.bs?cn=int&iv=2&interactionsStr=$$1088428755~~0~~1088428756~~c73c175334f43ac80c0^verURL~url=https://preview.adserving.ru/#https://bs.serving-sys.ru/Serving/adServer.bs?c=23&cn=display&pli=1088428751&ord=[timestamp]&pcp=$$[[APP_ID]]$$&LineID=$$erid$$&method=2~0~01020~267$$&usercookie=487a441c-1741-659e-5852-a2913b9de065&OptOut=1&rnd=0.8876062111329626&res=128
+
+https://bs.serving-sys.ru/Serving/adServer.bs?cn=int&iv=2&interactionsStr=$$1088428755~~0~~1088428756~~c73c175334f43ac80c0^AdParams~ifr=1&loc=134x245&size=x&cb=2&env=0&vsbp=10&bi=-1&idx=1~0~01020~264$$&usercookie=487a441c-1741-659e-5852-a2913b9de065&OptOut=1&rnd=0.3764162887102992&res=128
+
+* https://bs.serving-sys.ru/Serving/adServer.bs?cn=int&iv=2&interactionsStr=$$1088428755~~0~~1088428756~~c73c175334f43ac80c0^plparams~res=1920x1080&psz=-1#-1#640x360&oset=133x64&bsc=1.00&ifr=1&ssc=-1&smode=-1&fs=0&vport=1228x849&poset=133x64&ivp=-1&env=0~0~01020~265$$&usercookie=487a441c-1741-659e-5852-a2913b9de065&OptOut=1&rnd=0.7281803291598425&res=128
+
+https://bs.serving-sys.ru/Serving/adServer.bs?cn=int&iv=2&int=1088428755~~0~~1088428756~~c73c175334f43ac80c0^AdStart~0~0~01020~263^VsR~0~0~01020~266&usercookie=487a441c-1741-659e-5852-a2913b9de065&OptOut=1&rnd=0.8965260757502428&res=128
+
+* https://bs.serving-sys.ru/Serving/adServer.bs?cn=int&iv=2&interactionsStr=$$1088428755~~0~~1088428756~~c73c175334f43ac80c0^plparams~res=1920x1080&psz=-1#-1#640x360&oset=133x64&bsc=1.00&ifr=1&ssc=-1&smode=-1&fs=0&vport=1228x849&poset=133x64&ivp=-1&env=0~0~00020~267$$&usercookie=487a441c-1741-659e-5852-a2913b9de065&OptOut=1&rnd=0.7749005262293192&res=128
+
+https://bs.serving-sys.ru/Serving/adServer.bs?cn=int&iv=2&interactionsStr=$$1088428755~~0~~1088428756~~c73c175334f43ac80c0^ActualSize~640x360x0x1x0000x1x1x-1x-1~0~01020~271$$&usercookie=487a441c-1741-659e-5852-a2913b9de065&OptOut=1&rnd=0.09796264524879705&res=128
+
+https://bs.serving-sys.ru/Serving/adServer.bs?cn=int&iv=2&int=1088428755~~0~~1088428756~~c73c175334f43ac80c0^ebVideoUnmuted~0~0~01010~268^ebUniqueVideoStarted~0~0~01010~351^ebVideoStarted~1~0~01010~351&usercookie=487a441c-1741-659e-5852-a2913b9de065&OptOut=1&rnd=0.745966122362408&res=128
+
+https://bs.serving-sys.ru/Serving/adServer.bs?cn=int&iv=2&int=1088428755~~0~~1088428756~~c73c175334f43ac80c0^ebVideoAutoStart~0~0~01010~580&usercookie=487a441c-1741-659e-5852-a2913b9de065&OptOut=1&rnd=0.7323024406137599&res=128
+
+https://bs.serving-sys.ru/Serving/adServer.bs?cn=int&iv=2&interactionsStr=$$1088428755~~0~~1088428756~~c73c175334f43ac80c0^Debug~{"isTopWindowAvailable":true}~0~01020~580$$&usercookie=487a441c-1741-659e-5852-a2913b9de065&OptOut=1&rnd=0.2805822204603642&res=128
+
+https://bs.serving-sys.ru/Serving/adServer.bs?cn=int&iv=2&int=1088428755~~0~~1088428756~~c73c175334f43ac80c0^ebVideoStreamRecordable~0~0~01010~580&usercookie=487a441c-1741-659e-5852-a2913b9de065&OptOut=1&rnd=0.8854855438753529&res=128
+
+https://bs.serving-sys.ru/Serving/adServer.bs?cn=int&iv=2&int=1088428755~~0~~1088428756~~c73c175334f43ac80c0^VsIAB~0~0~01020~2273&usercookie=487a441c-1741-659e-5852-a2913b9de065&OptOut=1&rnd=0.7810494166507949&res=128
+
+https://bs.serving-sys.ru/Serving/adServer.bs?cn=int&iv=2&int=1088428755~~0~~1088428756~~c73c175334f43ac80c0^eb25Per_Played~0~0~01010~8009&usercookie=487a441c-1741-659e-5852-a2913b9de065&OptOut=1&rnd=0.39919272224614755&res=128
+
+https://bs.serving-sys.ru/Serving/adServer.bs?cn=int&iv=2&int=1088428755~~0~~1088428756~~c73c175334f43ac80c0^eb50Per_Played~0~0~01010~15447&usercookie=487a441c-1741-659e-5852-a2913b9de065&OptOut=1&rnd=0.4366106754282778&res=128
+
+https://bs.serving-sys.ru/Serving/adServer.bs?cn=int&iv=2&int=1088428755~~0~~1088428756~~c73c175334f43ac80c0^eb75Per_Played~0~0~01010~23153&usercookie=487a441c-1741-659e-5852-a2913b9de065&OptOut=1&rnd=0.02502620947203049&res=128
+
+https://bs.serving-sys.ru/Serving/adServer.bs?cn=int&iv=2&int=1088428755~~0~~1088428756~~c73c175334f43ac80c0^ebVideoFullPlay~0~0~01010~30455&usercookie=487a441c-1741-659e-5852-a2913b9de065&OptOut=1&rnd=0.8114449559202945&res=128
+
+https://bs.serving-sys.ru/Serving/adServer.bs?cn=int&iv=2&int=1088428755~~0~~1088428756~~c73c175334f43ac80c0^eos~0~0~01020~30462^ebAdDuration~30~0~01020~30463^VsAvSu~100~0~01020~30463^VsAvSc~22~0~01020~30464^ebVideoPlayDuration~30~0~01010~30464^ebVideoAssetDuration~30~0~01010~30464&usercookie=487a441c-1741-659e-5852-a2913b9de065&OptOut=1&rnd=0.449059335120502&res=128
+
+TOTAL: 16

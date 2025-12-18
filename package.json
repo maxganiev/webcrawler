@@ -1,0 +1,21 @@
+{
+	"private": true,
+	"scripts": {
+		"watch": "webpack --watch --config webpack_configs/webpack.config.js",
+		"override:vpaid": "webpack --watch --config webpack_configs/vpaid_override.js",
+		"override:adkit-amd": "webpack --watch --config webpack_configs/adkit_override_amd.js",
+		"override:adkit": "cd src/adkit/v2 && node r.js -o build.config.js && cd ../../../ && npx terser build/ds.serving-sys.ru/BurstingCachedScriptsDev/adkit/1_0_41_6/adkit.js -c -m -o build/ds.serving-sys.ru/BurstingCachedScriptsDev/adkit/1_0_41_6/adkit.js",
+		"override:eb": "webpack --watch --config webpack_configs/eb.js",
+		"override:html5banner": "webpack --watch --config webpack_configs/html5banner.js",
+		"watch:override": "npm run override:html5banner",
+		"start-crawler": "cd site-crawler && node server.js"
+	},
+	"dependencies": {
+		"jsdom": "^19.0.0",
+		"webpack": "^5.97.1"
+	},
+	"devDependencies": {
+		"concurrently": "^9.1.2",
+		"webpack-cli": "^6.0.1"
+	}
+}

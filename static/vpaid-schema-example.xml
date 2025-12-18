@@ -1,0 +1,41 @@
+<VAST xmlns:MM="https://api.mediamind.com/V1/DataContracts" version="2.0">
+  <Ad id="1000288808">
+    <InLine>
+      <AdSystem>
+        <![CDATA[ MediaMind ]]>
+      </AdSystem>
+    <AdTitle>
+      <![CDATA[ Direct_DIR_MediaToday_RON_InStreamNonSkippable_10s_ENC_BRD_CPM-oCPM_Prospecting_1SD-NOGEO-BHV-NOCTX-NOPD_RUS_VPD_SIZM_desk ]]>
+    </AdTitle>
+  <Description>
+    <![CDATA[ Direct_DIR_MediaToday_RON_InStreamNonSkippable_10s_ENC_BRD_CPM-oCPM_Prospecting_1SD-NOGEO-BHV-NOCTX-NOPD_RUS_VPD_SIZM_desk ]]>
+  </Description>
+    <Impression id="1000288815">
+      <![CDATA[ https://www.tns-counter.ru/V13a****havas_ad/ru/UTF-8/tmsec=havas_cid1100635-posid2168712/[timestamp] ]]>
+    </Impression>
+  <Impression id="1087383155">
+    <![CDATA[ https://1042--a072800b-0c80-04da-2398-b20cba773800.stbid.ru ]]>
+  </Impression>
+    <Impression id="1088008843">
+      <![CDATA[ https://a072800b-0c80-04da-2398-b20cba773800.bs.serving-sys.ru ]]>
+    </Impression>
+  <Creatives>
+    <Creative id="1000288812" AdID="1000288812" sequence="1">
+      <Linear>
+        <Duration>00:00:10</Duration>
+        <TrackingEvents/>
+        <VideoClicks/>
+        <AdParameters>
+          <![CDATA[ {"tag":"https://bs.serving-sys.ru/Serving/adServer.bs?cn=display&c=31&ai=1087265323&dg=1087265324&sdg=1087265324&PluID=0&usercookie=15989d07-6d1a-daa0-9aa0-4c9a75206ba9&sessionid=21ad70862b05097b17a&filghtId=&ta=-1&optOut=0&LineID=$$erid$$","vpaidFileName":"VPAIDAPI.js","adDuration":"00:00:10","instreamFeatureFlags":{"IFF_reducePauseEvent":true,"IFF_UnloadQueue":true,"IFF_Tick":true}, "dbm":"1", "phm":"1", "error_url":"https://bs.serving-sys.ru/Serving/adServer.bs?cn=int&iv=2&interactionsStr=$$1088086339~~0~~1088086340~~46b56d56a57ba1094c9%5EError~##MACROS##~0~01020~260$$&usercookie=974d140e-2854-600b-7d83-5099e9b6b47e&OptOut=1&res=0"} ]]>
+        </AdParameters>
+          <MediaFiles>
+            <MediaFile id="1000288812" height="1080" width="1920" type="application/javascript" delivery="progressive" maintainAspectRatio="true" scalable="true" apiFramework="VPAID">
+            <![CDATA[ https://ds.serving-sys.ru/BurstingCachedScripts/VPAID/HTML5_2_2_0_0/VPAIDAPI.js ]]>
+          </MediaFile>
+        </MediaFiles>
+      </Linear>
+    </Creative>
+</Creatives>
+</InLine>
+</Ad>
+</VAST>

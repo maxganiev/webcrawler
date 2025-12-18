@@ -1,0 +1,22 @@
+{
+	"name": "site-crawler",
+	"version": "1.0.0",
+	"description": "site crawler",
+	"main": "server.js",
+	"scripts": {
+		"dev": "nodemon server.js",
+		"start": "node server.js"
+	},
+	"author": "Max Ganiev",
+	"license": "MIT",
+	"devDependencies": {
+		"nodemon": "^3.1.10"
+	},
+	"dependencies": {
+		"chromedriver": "^142.0.3",
+		"cors": "^2.8.5",
+		"dotenv": "^17.2.1",
+		"express": "^5.1.0",
+		"selenium-webdriver": "4.1.2"
+	}
+}

@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<VAST xmlns:MM="https://api.mediamind.com/V1/DataContracts" version="2.0">
+    <Ad id="1087821450">
+        <InLine>
+            <AdSystem>
+                <![CDATA[MediaMind]]>
+            </AdSystem>
+            <AdTitle>
+                <![CDATA[Hyper_test_vast]]>
+            </AdTitle>
+            <Description>
+                <![CDATA[Hyper_test_vast]]>
+            </Description>
+            <Error>
+                <![CDATA[https://bs.serving-sys.ru/error]]>
+            </Error>
+            <Impression id="1">
+                <![CDATA[https://bs.serving-sys.ru/Serving?cn=display&c=40&sessionid={ic_id}&ai=1087821454&usercookie=974d140e-2854-600b-7d83-5099e9b6b47e&oo=1&clsrc=2&clbv=_2_218_3_0&dg=1087821455&sdg=1087821455&ctick=4547&ord=8371191034219747088]]>
+            </Impression>
+            <Impression id="1087383155">
+                <![CDATA[https://1042--974d140e-2854-600b-7d83-5099e9b6b47e.stbid.ru]]>
+            </Impression>
+            <Creatives>
+                <Creative id="1087821454" AdID="1087821454" sequence="1">
+                    <Linear>
+                        <Duration>00:00:15</Duration>
+                        <TrackingEvents>
+                            <Tracking event="creativeView">
+                                <![CDATA[https://bs.serving-sys.ru/Serving/adServer.bs?cn=int&iv=2&int=1087821454~~0~~1087821455~~{ic_id}^CreativeView~0~0~01010~199130&usercookie=974d140e-2854-600b-7d83-5099e9b6b47e&rnd=1739872711460&res=0]]>
+                            </Tracking>
+                            <Tracking event="creativeView">
+                                <![CDATA[https://bs.serving-sys.ru/Serving/adServer.bs?cn=int&iv=2&int=1087821454~~0~~1087821455~~{ic_id}^AdStart~0~0~01010~199130&usercookie=974d140e-2854-600b-7d83-5099e9b6b47e&rnd=1739872711460&res=0]]>
+                            </Tracking>
+                            <Tracking event="start">
+                                <![CDATA[https://bs.serving-sys.ru/Serving/adServer.bs?cn=int&iv=2&int=1087821454~~0~~1087821455~~{ic_id}^ebVideoStarted~0~0~01010~199130&usercookie=974d140e-2854-600b-7d83-5099e9b6b47e&rnd=1739872711460&res=0]]>
+                            </Tracking>
+                            <Tracking event="firstQuartile">
+                                <![CDATA[https://bs.serving-sys.ru/Serving/adServer.bs?cn=int&iv=2&int=1087821454~~0~~1087821455~~{ic_id}^eb25Per_Played~0~0~01010~199130&usercookie=974d140e-2854-600b-7d83-5099e9b6b47e&rnd=1739872711460&res=0]]>
+                            </Tracking>
+                            <Tracking event="midpoint">
+                                <![CDATA[https://bs.serving-sys.ru/Serving/adServer.bs?cn=int&iv=2&int=1087821454~~0~~1087821455~~{ic_id}^eb50Per_Played~0~0~01010~199130&usercookie=974d140e-2854-600b-7d83-5099e9b6b47e&rnd=1739872711460&res=0]]>
+                            </Tracking>
+                            <Tracking event="thirdQuartile">
+                                <![CDATA[https://bs.serving-sys.ru/Serving/adServer.bs?cn=int&iv=2&int=1087821454~~0~~1087821455~~{ic_id}^eb75Per_Played~0~0~01010~199130&usercookie=974d140e-2854-600b-7d83-5099e9b6b47e&rnd=1739872711460&res=0]]>
+                            </Tracking>
+                            <Tracking event="complete">
+                                <![CDATA[https://bs.serving-sys.ru/Serving/adServer.bs?cn=int&iv=2&int=1087821454~~0~~1087821455~~{ic_id}^ebVideoFullPlay~0~0~01010~199130&usercookie=974d140e-2854-600b-7d83-5099e9b6b47e&rnd=1739872711460&res=0]]>
+                            </Tracking>
+                            <Tracking event="mute">
+                                <![CDATA[https://bs.serving-sys.ru/Serving/adServer.bs?cn=int&iv=2&int=1087821454~~0~~1087821455~~{ic_id}^ebVideoMute~0~0~01010~199130&usercookie=974d140e-2854-600b-7d83-5099e9b6b47e&rnd=1739872711460&res=0]]>
+                            </Tracking>
+                            <Tracking event="unmute">
+                                <![CDATA[https://bs.serving-sys.ru/Serving/adServer.bs?cn=int&iv=2&int=1087821454~~0~~1087821455~~{ic_id}^ebVideoUnmute~0~0~01010~199130&usercookie=974d140e-2854-600b-7d83-5099e9b6b47e&rnd=1739872711460&res=0]]>
+                            </Tracking>
+                            <Tracking event="pause">
+                                <![CDATA[https://bs.serving-sys.ru/Serving/adServer.bs?cn=int&iv=2&int=1087821454~~0~~1087821455~~{ic_id}^ebVideoPause~0~0~01010~199130&usercookie=974d140e-2854-600b-7d83-5099e9b6b47e&rnd=1739872711460&res=0]]>
+                            </Tracking>
+                            <Tracking event="fullscreen">
+                                <![CDATA[https://bs.serving-sys.ru/Serving/adServer.bs?cn=int&iv=2&int=1087821454~~0~~1087821455~~{ic_id}^ebFSStart~0~0~01010~199130&usercookie=974d140e-2854-600b-7d83-5099e9b6b47e&rnd=1739872711460&res=0]]>
+                            </Tracking>
+                        </TrackingEvents>
+                        <VideoClicks>
+                            <ClickThrough>
+                                <![CDATA[https://bs.serving-sys.ru/Serving/adServer.bs?cn=brd&PluID=0&Pos=6100878231236526&EyeblasterID=1087821454&clk=0&sct=1&dg=1087821455&dgo=1087821455&di=0&sessionid={ic_id}&usercookie=974d140e-2854-600b-7d83-5099e9b6b47e&OptOut=1&lineid=$${bundle_id}&erid=erid$$]]>
+                            </ClickThrough>
+                        </VideoClicks>
+                        <MediaFiles>
+                            <MediaFile id="1087823614" height="1080" width="1920" type="video/mp4" delivery="progressive" maintainAspectRatio="true" scalable="true">
+                                <![CDATA[https://ds.serving-sys.ru/resources/prod/adserving/Test_Campaign_2024/hyper_2eaa35bd.mp4]]>
+                            </MediaFile>
+                        </MediaFiles>
+                    </Linear>
+                </Creative>
+            </Creatives>
+            <Extensions>
+        <Extension type="AdVerifications">
+          <AdVerifications>
+            <Verification vendor="iabtechlab.com-omid">
+               <JavaScriptResource apiFramework="omid">
+                 <![CDATA[https://ds.serving-sys.ru/resources/cdn/omid/omid_proxy_verificator.bundle.js]]>
+              </JavaScriptResource>  
+
+              <VerificationParameters>
+                <![CDATA[{"uid":"1919", "sessionId":"111222333", "pli":"000000", "adid":"000000", "dg":"1", "ad":"50_5", "ag":"75_4", "video":"1", "dbm":"1"}]]>
+                </VerificationParameters>
+            </Verification>  
+          </AdVerifications>
+        </Extension>
+      </Extensions>
+        </InLine>
+    </Ad>
+</VAST>

@@ -1,0 +1,10 @@
+{
+	"compilerOptions": {
+		"baseUrl": "./",
+		"paths": {
+			"utils/*": ["src/utils/*"],
+			"common-modules/*": ["src/common-modules/*"]
+		},
+		"checkJs": true
+	}
+}

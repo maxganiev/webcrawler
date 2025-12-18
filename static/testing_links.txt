@@ -1,0 +1,5 @@
+in-banner:
+https://bs.serving-sys.ru/Serving/adServer.bs?c=23&cn=display&pli=1088428751&ord=[timestamp]&pcp=$$[[APP_ID]]$$&LineID=$$erid$$
+
+vpaid:
+https://bs.serving-sys.ru/Serving/adServer.bs?c=23&cn=display&pli=1088428751&ord=[timestamp]&pcp=$$[[APP_ID]]$$&LineID=$$erid$$

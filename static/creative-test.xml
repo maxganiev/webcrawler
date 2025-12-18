@@ -1,0 +1,46 @@
+<VAST xmlns:MM="https://api.mediamind.com/V1/DataContracts" version="2.0">
+  <Ad id="1088293564">
+    <InLine>
+      <AdSystem>
+<![CDATA[ MediaMind ]]>
+</AdSystem>
+      <AdTitle>
+<![CDATA[ Wi-Fi_Fullscreen video_19_W.25-44_Socdem_2pd-rtg_CS_Brandsite_CPM_720x1280 ]]>
+</AdTitle>
+      <Description>
+<![CDATA[ Wi-Fi_Fullscreen video_19_W.25-44_Socdem_2pd-rtg_CS_Brandsite_CPM_720x1280 ]]>
+</Description>
+      <Impression id="1088297718">
+<![CDATA[ https://wcm.weborama-tech.ru/fcgi-bin/dispatch.fcgi?a.A=im&a.si=2152&a.te=5866&a.aap=1069&a.agi=643&a.hr=XC&g.ra=~RANDOM~ ]]>
+</Impression>
+      <Impression id="1087383155">
+<![CDATA[ https://1042--a072800b-0c80-04da-2398-b20cba773800.stbid.ru ]]>
+</Impression>
+      <Impression id="1088008843">
+<![CDATA[ https://a072800b-0c80-04da-2398-b20cba773800.bs.serving-sys.ru ]]>
+</Impression>
+      <Impression id="1088073631">
+<![CDATA[ https://dmg.digitaltarget.ru/1/7692/i/i?a=4289&e=a072800b-0c80-04da-2398-b20cba773800 ]]>
+</Impression>
+      <Creatives>
+        <Creative id="1088293568" AdID="1088293568" sequence="1">
+          <Linear>
+            <Duration>00:00:08</Duration>
+            <TrackingEvents />
+            <VideoClicks />
+            <AdParameters>
+<![CDATA[ {"tag":"https://bs.serving-sys.ru/Serving/adServer.bs?cn=display&c=31&ai=1088293568&dg=1088293569&sdg=1088293569&PluID=0&usercookie=a072800b-0c80-04da-2398-b20cba773800&sessionid=bc9bb400e2190423179&filghtId=&ta=-1&optOut=0&LineID=$$erid$$","zIndex":"1001","vpaidPath":"https://ds.serving-sys.ru/BurstingCachedScripts/VPAID/HTML5_2_4_0_0","vpaidFileName":"VPAIDAPI.js","adDuration":"00:00:08","phm":1,"instreamFeatureFlags":{"IFF_reducePauseEvent":true,"IFF_UnloadQueue":true,"IFF_Tick":true}} ]]>
+</AdParameters>
+            <MediaFiles>
+              <MediaFile id="1088293568" height="1280" width="720" type="application/javascript"
+                delivery="progressive" maintainAspectRatio="true" scalable="true"
+                apiFramework="VPAID">
+<![CDATA[ https://ds.serving-sys.ru/BurstingCachedScripts/VPAID/HTML5_2_4_0_0/VPAIDAPI.js ]]>
+</MediaFile>
+            </MediaFiles>
+          </Linear>
+        </Creative>
+      </Creatives>
+    </InLine>
+  </Ad>
+</VAST>
